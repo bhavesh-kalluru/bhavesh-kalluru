@@ -265,7 +265,7 @@ I'm into new technology, trucking and volleyball — and always interested in ho
 **Quote of the day**
 
 <!-- DAILY:QUOTE -->
-> “The secret of getting ahead is getting started.” — Mark Twain
+> “Stay hungry. Stay foolish.” — Steve Jobs
 <!-- END:QUOTE -->
 
 </details>
