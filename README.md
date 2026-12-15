@@ -285,7 +285,7 @@ I'm into new technology, trucking and volleyball — and always interested in ho
 **Quote of the day**
 
 <!-- DAILY:QUOTE -->
-> “Make it work, make it right, make it fast.” — Kent Beck
+> “The secret of getting ahead is getting started.” — Mark Twain
 <!-- END:QUOTE -->
 
 </details>
