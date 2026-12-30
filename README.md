@@ -139,6 +139,9 @@ The code shows *what* I built; the decision journal explains *why* I built it th
 
 ### Industry Engineering Lab
 
+**Lab notebook · 2026-12-30 (not published):** EchoAtlas — Acoustic Survey Explorer (acoustic consulting). Browser UI, Python standard-library JSON API, SQLite and synthetic equal-duration readings. **Decision:** aggregate logarithmic levels in the energy domain rather than arithmetic averaging; assumes comparable equal-duration readings. **Verified:** six local unittest tests passed (energy calculation, validation, duplicates, persistence, repeatable seed and HTTP integration); ZIP integrity passed. **Unverified:** browser interaction, Docker, hosted CI and deployment. No authentication, calibration or compliance assessment. Dedicated repository creation unavailable; no project link.
+
+
 I also explore full-stack systems across sectors such as municipal utilities, retail sustainability, and library operations. **Work-in-progress projects are not presented as published repositories.** Each completed project will have a separate public repository, a demo, an architecture overview, and an explicit verification checklist.
 
 **Project quality bar:** clear README · setup instructions · sample data · validation · tests · CI · Docker/deployment guide · limitations
