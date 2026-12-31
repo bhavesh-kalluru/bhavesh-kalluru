@@ -139,6 +139,8 @@ The code shows *what* I built; the decision journal explains *why* I built it th
 
 ### Industry Engineering Lab
 
+**Lab notebook · 2026-12-31 (not published):** SeedTrace — Native Seed Sample Ledger (native seed supply). Browser dashboard, Python JSON API, SQLite and synthetic germination counts. **Decision:** pool counts before division to weight each tested seed equally; assumes comparable sampling methods. **Verified:** six local unittest tests passed (weighted aggregation, validation, duplicate rejection, persistence, repeatable seed and HTTP integration); ZIP integrity passed. **Unverified:** browser interaction, Docker, hosted CI and deployment. No certification, authentication or sampling protocol metadata. Dedicated repository creation unavailable; no project link.
+
 **Lab notebook · 2026-12-30 (not published):** EchoAtlas — Acoustic Survey Explorer (acoustic consulting). Browser UI, Python standard-library JSON API, SQLite and synthetic equal-duration readings. **Decision:** aggregate logarithmic levels in the energy domain rather than arithmetic averaging; assumes comparable equal-duration readings. **Verified:** six local unittest tests passed (energy calculation, validation, duplicates, persistence, repeatable seed and HTTP integration); ZIP integrity passed. **Unverified:** browser interaction, Docker, hosted CI and deployment. No authentication, calibration or compliance assessment. Dedicated repository creation unavailable; no project link.
 
 
